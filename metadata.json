@@ -1,0 +1,7 @@
+{
+  "name": "Maskan",
+  "description": "A digital companion for knitters with interactive project logs, voice-controlled row counters, and a vibrant community.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

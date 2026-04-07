@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-maskan-bg: #fbfbe2;
+  --color-maskan-brown: #704F38;
+  --color-maskan-beige: #F3F2E0;
+  --color-maskan-green: #4CAF50;
+}
+
+@layer base {
+  body {
+    @apply bg-maskan-bg text-maskan-brown font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
